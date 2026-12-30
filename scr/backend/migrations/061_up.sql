@@ -1,0 +1,1 @@
+ALTER TABLE saved_trips ADD CONSTRAINT fk_saved_trips_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE RESTRICT ON UPDATE RESTRICT;

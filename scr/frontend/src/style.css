@@ -1,0 +1,725 @@
+
+/* ===================================
+   AI TRAVEL PLANNER - UX/UI DESIGN
+=================================== */
+
+/* 1. GIAO DIỆN CHUNG */
+:root {
+  --ink: #102847;
+  --blue: #1456b7;
+  --gold: #ffcb55;
+  --line: #dce6f1;
+  --tint: #edf5ff;
+  --radius: 16px;
+  --lift: 0 4px 18px #1028470a;
+  --bs-primary-rgb: 20, 86, 183;
+  --bs-link-color-rgb: 20, 86, 183;
+}
+
+body {
+  background-color: #f4f8fc;
+  color: #213047;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ===================================
+   4. TIÊU ĐỀ
+=================================== */
+
+h1, h2, h3 {
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+/* ===================================
+   5. THẺ NỘI DUNG
+=================================== */
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--lift);
+  overflow-wrap: anywhere;
+}
+
+.btn, .form-control, .form-select {
+  min-height: 44px;
+  border-radius: 9px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 650;
+  padding-inline: 16px;
+}
+
+/* ===================================
+   6. NÚT BẤM
+=================================== */
+
+.btn-primary {
+  background-color: var(--blue);
+  border-color: var(--blue);
+  color: #ffffff;
+  border-radius: 8px;
+  font-weight: 650;
+}
+
+.btn-primary:hover {
+  background-color: #1054b8;
+  border-color: #1054b8;
+}
+
+.btn-warning {
+  background-color: var(--gold);
+  border-color: var(--gold);
+  color: #172b4d;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.btn-warning:hover {
+  background-color: #e0a600;
+  border-color: #e0a600;
+  color: #172b4d;
+}
+
+.btn:focus-visible,
+.nav-link:focus-visible {
+  outline: 3px solid #f5b700;
+  outline-offset: 3px;
+}
+
+/* ===================================
+   7. FORM TẠO LỊCH TRÌNH
+=================================== */
+
+.form-control,
+.form-select {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: #213047;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #1769e0;
+  box-shadow: 0 0 0 3px rgba(23, 105, 224, 0.15);
+}
+
+.form-label {
+  color: #213047;
+  font-weight: 500;
+}
+
+/* ===================================
+   8. CHI TIẾT LỊCH TRÌNH
+=================================== */
+
+.activity {
+  position: relative;
+  border-left: 2px solid var(--line);
+  padding: 0 0 26px 28px;
+  margin-left: 16px;
+}
+
+.activity:last-child {
+  padding-bottom: 0;
+  border-color: transparent;
+}
+
+.activity strong,
+.activity b {
+  color: #123456;
+}
+
+.activity-cost-details {
+  max-width: 100%;
+  margin-top: 6px;
+  color: #53647a;
+  font-size: 13px;
+}
+
+.activity-cost-details summary {
+  width: fit-content;
+  color: #1769a8;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.activity-cost-details-list {
+  display: grid;
+  gap: 5px;
+  margin: 8px 0;
+}
+
+.activity-cost-details-list > div {
+  display: grid;
+  grid-template-columns: minmax(110px, 0.7fr) minmax(0, 1.3fr);
+  gap: 8px;
+}
+
+.activity-cost-details-list dt {
+  font-weight: 600;
+}
+
+.activity-cost-details-list dd,
+.activity-cost-details-note {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* ===================================
+   10. FIX FOOTER CUỐI TRANG
+=================================== */
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+html {
+  height: 100%;
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root > main {
+  flex: 1 0 auto;
+}
+
+/* ===================================
+   11. RESPONSIVE - ĐIỆN THOẠI
+=================================== */
+
+@media (max-width: 768px) {
+  .card {
+    border-radius: 12px;
+  }
+}
+
+/* Ô ngân sách có đơn vị VNĐ */
+.input-group .form-control {
+  border-radius: 8px 0 0 8px;
+}
+
+.input-group .input-group-text {
+  background-color: #eaf2ff;
+  color: #1558C0;
+  border: 1px solid #cbd5e1;
+  border-left: 0;
+  border-radius: 0 8px 8px 0;
+  font-weight: 700;
+  padding: 10px 16px;
+}
+
+/* ===================================
+   12. TỔNG QUAN VÀ PHÂN TÍCH KINH PHÍ
+=================================== */
+
+.budget-summary-card,
+.budget-optimization-card {
+  min-width: 0;
+  border: 1px solid #e1eaf4;
+}
+
+.budget-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0 0 12px;
+}
+
+.budget-metric {
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #f3f6fa;
+}
+
+.budget-metric-total {
+  background: #eaf3ff;
+  color: #1558a6;
+}
+
+.budget-metric dt,
+.budget-proposal-totals dt,
+.budget-suggestion-costs dt {
+  color: #52647b;
+  font-size: .81rem;
+  font-weight: 500;
+}
+
+.budget-metric dd,
+.budget-proposal-totals dd,
+.budget-suggestion-costs dd {
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.budget-status {
+  margin: 0 0 12px;
+  color: #43556d;
+  font-size: .86rem;
+}
+
+.budget-status-complete {
+  color: #1558a6;
+}
+
+.budget-status-over {
+  color: #9c252d;
+}
+
+.budget-progress-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+  color: #34445a;
+  font-size: .85rem;
+}
+
+.budget-progress,
+.budget-category-track {
+  overflow: hidden;
+  border-radius: 99px;
+  background: #e8eef5;
+}
+
+.budget-progress {
+  height: 8px;
+}
+
+.budget-progress-complete {
+  background: #2878c7;
+}
+
+.budget-progress-incomplete {
+  background: #587b9f;
+}
+
+.budget-progress-over {
+  background: #bf4b53;
+}
+
+.budget-breakdown {
+  margin-top: 17px;
+}
+
+.budget-breakdown-list,
+.budget-suggestion-list,
+.budget-expense-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.budget-breakdown-list {
+  display: grid;
+  gap: 7px;
+}
+
+.budget-breakdown-row {
+  display: grid;
+  grid-template-columns: minmax(105px, 140px) minmax(28px, 1fr) minmax(165px, auto);
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  font-size: .85rem;
+}
+
+.budget-category-label {
+  color: #34445a;
+}
+
+.budget-category-track {
+  height: 5px;
+}
+
+.budget-category-value {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: end;
+  gap: 0 7px;
+  text-align: right;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+
+.budget-category-value small {
+  color: #52647b;
+}
+
+.budget-details {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid #e1eaf4;
+}
+
+.budget-details > summary {
+  cursor: pointer;
+  color: #1558a6;
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+.budget-details-content {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.budget-calculation {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #f3f6fa;
+  font-size: .85rem;
+}
+
+.budget-calculation dd {
+  margin: 0;
+}
+
+.budget-expense-details {
+  padding: 7px 10px;
+  border: 1px solid #e1eaf4;
+  border-radius: 7px;
+  overflow-wrap: anywhere;
+  font-size: .85rem;
+}
+
+.budget-expense-details summary {
+  cursor: pointer;
+  color: #34445a;
+}
+
+.budget-expense-heading {
+  display: inline-flex;
+  max-width: calc(100% - 20px);
+  flex-wrap: wrap;
+  gap: 0 8px;
+}
+
+.budget-expense-list {
+  display: grid;
+  gap: 5px;
+  margin: 8px 0;
+}
+
+.budget-expense-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, auto);
+  gap: 6px 12px;
+}
+
+.budget-expense-list li > :last-child {
+  text-align: right;
+}
+
+.budget-expense-list small {
+  display: block;
+  color: #52647b;
+}
+
+.budget-detail-notes {
+  margin: 4px 0 0;
+  padding-left: 20px;
+}
+
+.budget-proposal-totals,
+.budget-suggestion-costs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  margin: 0;
+}
+
+.budget-proposal-totals {
+  margin-bottom: 12px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  background: #eaf3ff;
+  color: #1558a6;
+}
+
+.budget-suggestion {
+  padding: 10px 0;
+  border-top: 1px solid #e1eaf4;
+  overflow-wrap: anywhere;
+}
+
+.budget-suggestion:last-child {
+  padding-bottom: 0;
+}
+
+.budget-suggestion-costs dd {
+  font-size: .88rem;
+}
+
+@media (max-width: 767px) {
+  .budget-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575px) {
+  .activity-cost-details-list > div {
+    grid-template-columns: 1fr;
+    gap: 1px;
+  }
+
+  .budget-breakdown-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, auto);
+    gap: 3px 8px;
+  }
+
+  .budget-category-track {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .budget-category-value {
+    max-width: 170px;
+  }
+}
+
+.map-stop-number {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  border: 2px solid white;
+  border-radius: 50%;
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 1px 4px #0005;
+}
+
+/* Shared page layout */
+main > .container { max-width: 1184px; overflow-wrap: anywhere; }
+main > .container h1 { font-size: clamp(1.65rem, 3vw, 2.15rem); font-weight: 760; }
+main > .container.py-5 { padding-block: clamp(24px, 4vw, 48px) !important; }
+main :is(a, button, summary, input, select):focus-visible {
+  outline: 3px solid #2270ce;
+  outline-offset: 3px;
+}
+main summary { cursor: pointer; color: var(--blue); font-weight: 600; }
+main summary, main input { scroll-margin-top: 100px; }
+main .alert { border-radius: 12px; }
+main .card.shadow-sm { box-shadow: var(--lift) !important; }
+main .account-page { max-width: 480px; }
+main .account-page h1 { font-size: 1.65rem; }
+.account-page .card { border-top: 4px solid var(--blue); }
+main .planner { max-width: 872px; }
+.planner legend {
+  display: flex;
+  float: none;
+  align-items: center;
+  gap: 10px;
+  font-weight: 710;
+  color: var(--blue);
+  font-size: 1.13rem;
+  margin-bottom: 16px;
+}
+.planner fieldset + fieldset { border-top: 1px solid var(--line); padding-top: 20px; }
+.planner [aria-invalid=true] { border-color: #b42334; }
+.planner .form-label { margin-bottom: 5px; font-weight: 600; }
+.preference-list, .day-nav, .trip-facts, .map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.preference-list label, .day-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 7px 13px;
+  font-size: .92rem;
+  font-weight: 600;
+  border: 1px solid #c8d7e9;
+  border-radius: 10px;
+  cursor: pointer;
+  background: white;
+}
+.preference-list input { margin-top: 0; }
+.preference-list label:has(:checked), .day-nav a:hover {
+  background: var(--tint);
+  color: var(--blue);
+  border-color: var(--blue);
+}
+.planner .btn-warning { min-height: 52px; font-size: 1.06rem; }
+.planner [aria-busy=true] .btn-warning::before {
+  content: '';
+  width: 18px;
+  height: 18px;
+  margin-right: 10px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: spinner-border .8s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .planner [aria-busy=true] .btn-warning::before { animation: none; }
+}
+.trip-facts { color: #415a76; margin-bottom: 22px; }
+.trip-facts span, .notice {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 8px;
+  font-size: .85rem;
+  font-weight: 600;
+  color: var(--blue);
+  background: #e2efff;
+}
+.notice { color: #804509; background: #fff1d3; margin-bottom: 8px; }
+.day-nav { margin: 24px 0 16px; scroll-margin-top: 90px; }
+.day-links { display: flex; justify-content: space-between; flex-wrap: wrap; padding-inline: 16px; border-top: 1px solid var(--line); }
+.day-links a { padding: 12px 0; text-decoration: none; font-size: .9rem; font-weight: 600; }
+.day-nav a[aria-current] { border-color: var(--blue); background: var(--tint); }
+.day-nav a { gap: 6px; text-decoration: none; }
+.day-nav a:last-child { background: var(--blue); color: white; }
+.day-card, .map-card { scroll-margin-top: 90px; }
+.day-card .card-header {
+  background: var(--tint);
+  color: #114b98;
+  border-radius: var(--radius) var(--radius) 0 0;
+  border-bottom: 1px solid var(--line);
+  padding: 16px 22px;
+}
+.day-card .card-body { padding: 22px; }
+.timeline-dot {
+  position: absolute;
+  left: -18px;
+  top: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  background: var(--tint);
+  color: var(--blue);
+}
+.dot-food { color: #934305; background: #fff0da; }
+.dot-accommodation, .dot-rest { background: #f1eaff; color: #6733a6; }
+.dot-transport { background: #e1f6f1; color: #087260; }
+.activity-meta { font-size: .88rem; color: #4c6380; }
+.activity h3 { margin: 4px 0; font-size: 1.09rem; line-height: 1.42; font-weight: 700; }
+.activity p { font-size: .94rem; }
+.activity p.small { font-size: .86rem; }
+.map-card .leaflet-container {
+  width: 100%;
+  height: clamp(300px, 40vh, 440px);
+  border-radius: 12px;
+  isolation: isolate;
+  overflow-wrap: normal;
+}
+.map-card .leaflet-popup-content { max-width: min(220px, 50vw); overflow-wrap: anywhere; }
+.route-summary { background: #f4f8fc; border-radius: 12px; padding: 12px; margin-bottom: 12px; font-size: .94rem; }
+.map-legend { gap: 12px; font-size: .85rem; margin-top: 10px; }
+.map-legend i { display: inline-block; width: 18px; height: 4px; vertical-align: middle; margin-right: 5px; }
+.saved-card h2 svg { color: var(--blue); vertical-align: -3px; }
+.saved-card .card-body { padding: 22px; }
+.budget-metric-total { background: var(--blue); color: white; }
+.budget-metric-total dt { color: white; }
+@media (min-width: 992px) {
+  .map-card { position: sticky; top: 86px; max-height: calc(100dvh - 100px); overflow-y: auto; }
+}
+@media (max-width: 575px) {
+  .planner .card, .account-page .card, .day-card .card-body { padding: 16px !important; }
+  .day-nav a, .preference-list label { padding-inline: 10px; }
+  .map-card summary, .planner summary, .budget-details > summary { padding-block: 10px; }
+  .travel-navbar .travel-brand { font-size: 16px; }
+  .footer-feature-grid { grid-template-columns: 1fr; }
+}
+
+.trip-map-panel {
+  position: static;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: white;
+}
+.map-heading, .map-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.map-heading h2 { margin: 0 auto 0 0; font-size: 1.05rem; }
+.map-heading .btn {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  padding: 8px 10px;
+}
+.map-actions { flex-wrap: wrap; }
+.map-actions .form-select { min-width: 0; flex: 1 0 100%; }
+.map-actions .btn { flex: 1 1 100px; line-height: 1.25; padding-inline: 6px; }
+.trip-map-panel .btn, .map-actions select { min-height: 44px; }
+html:has(.trip-map-panel:modal), body:has(.trip-map-panel:modal) { overflow: hidden; }
+.trip-map-panel::backdrop { background: rgb(13 38 66 / 55%); }
+.trip-map-panel:modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 40px);
+  height: calc(100dvh - 40px);
+  max-height: none;
+  margin: auto;
+  padding: 16px;
+  border-radius: 18px;
+  overscroll-behavior: contain;
+}
+.trip-map-panel:modal > * { flex-shrink: 0; }
+.trip-map-panel:modal .leaflet-container { flex: 1 0 200px; height: auto; }
+.trip-map-panel:modal .route-summary, .trip-map-panel:modal > details { display: none; }
+.trip-map-panel:modal .alert, .trip-map-panel:modal .notice {
+  padding: 4px 8px;
+  font-size: .82rem;
+  margin: 0 0 6px;
+}
+.trip-map-panel:modal .map-legend { margin-top: 6px; gap: 4px 10px; }
+@media (min-width: 768px) {
+  .trip-map-panel:modal .map-actions .form-select { flex: 0 1 240px; }
+  .trip-map-panel:modal .map-actions .btn { flex: 0 1 auto; padding-inline: 16px; }
+}
+@media (max-width: 767px), (max-height: 500px) {
+  .trip-map-panel:modal {
+    width: 100%;
+    height: 100dvh;
+    border-radius: 0;
+    padding: max(8px, env(safe-area-inset-top)) 8px max(8px, env(safe-area-inset-bottom));
+  }
+  .map-heading, .map-actions { gap: 6px; margin-bottom: 6px; }
+  .trip-map-panel:modal .map-legend, .trip-map-panel:modal > small { font-size: .76rem; }
+}
+@media (max-width: 420px) {
+  .map-heading h2 { font-size: .94rem; }
+  .map-heading .btn { padding-inline: 7px; }
+}

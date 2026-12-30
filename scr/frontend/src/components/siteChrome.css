@@ -1,0 +1,253 @@
+.site-shell,
+.home-shell {
+  width: min(calc(100% - 64px), 1280px);
+  margin-inline: auto;
+}
+
+.travel-navbar {
+  color: #142c4e;
+  background: #fff;
+  border-bottom: 1px solid #deebf5;
+  box-shadow: 0 2px 12px #163a6310;
+}
+
+.travel-nav-inner,
+.travel-nav-menu,
+.travel-nav-links,
+.travel-nav-account,
+.travel-brand {
+  display: flex;
+  align-items: center;
+}
+
+.travel-navbar .travel-brand:hover {
+  color: #114da4;
+}
+
+.travel-nav-inner {
+  min-height: 72px;
+  gap: clamp(20px, 3.8vw, 60px);
+}
+
+.travel-brand {
+  flex: none;
+  gap: 10px;
+  color: inherit;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -.045em;
+  text-decoration: none;
+}
+
+.travel-brand-mark {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border-radius: 10px;
+  background: #1456b7;
+  color: #fff;
+  font-size: 21px;
+  line-height: 1;
+}
+
+.travel-nav-menu {
+  flex: 1;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.travel-nav-links,
+.travel-nav-account {
+  gap: 6px;
+}
+
+.travel-navbar .nav-link,
+.travel-account-button {
+  padding: 9px 12px;
+  border-radius: 8px;
+  color: #314d6f;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.45;
+  text-decoration: none;
+  transition: background-color .18s ease, color .18s ease;
+}
+
+.travel-navbar .nav-link:hover,
+.travel-navbar .nav-link.active {
+  background: #eaf2fd;
+  color: #114da4;
+}
+
+.travel-account-button {
+  border: 1px solid #c2d8f3;
+  background: #fff;
+  color: #114da4;
+}
+
+.travel-account-button:hover,
+.travel-account-button.active {
+  background: #eaf2fd;
+  color: #0d3d85;
+}
+
+.travel-nav-user {
+  max-width: 180px;
+  overflow: hidden;
+  color: #385573;
+  font-size: 14px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.travel-nav-toggle {
+  display: none;
+  padding: 8px;
+  border: 1px solid #cfdeef;
+  border-radius: 8px;
+  background: #fff;
+  color: #123e78;
+}
+
+.travel-navbar :is(a, button):focus-visible,
+.footer-custom :is(a, summary):focus-visible {
+  outline: 3px solid #2a71d4;
+  outline-offset: 3px;
+}
+
+.footer-custom {
+  background: #102847;
+  color: #fff;
+}
+
+.footer-container {
+  padding-block: 38px 20px;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 24px 48px;
+  padding-bottom: 26px;
+}
+
+.footer-custom h2 {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.footer-custom p,
+.footer-custom li,
+.footer-bottom {
+  color: #c7d7e8;
+  font-size: 14px;
+}
+
+.footer-about p {
+  max-width: 420px;
+  margin: 12px 0 0;
+}
+
+.footer-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-feature-grid li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.footer-feature-grid svg {
+  flex: none;
+  margin-top: 3px;
+  color: #8eb9ef;
+}
+
+.footer-bottom {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  gap: 12px 24px;
+  border-top: 1px solid #ffffff26;
+  padding-top: 15px;
+}
+
+.footer-photo-credits summary {
+  cursor: pointer;
+}
+
+.footer-photo-credits ul {
+  margin: 8px 0 4px;
+  padding-inline-start: 18px;
+}
+
+.footer-photo-credits a {
+  color: #d6e8ff;
+  text-underline-offset: 3px;
+}
+
+.footer-photo-credits p {
+  margin: 0;
+}
+
+.footer-feature-grid a { color: inherit; text-underline-offset: 4px; }
+.travel-navbar { max-height: 90dvh; overflow-y: auto; }
+@media (max-width: 1060px) {
+  .travel-nav-inner {
+    min-height: 64px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0;
+    padding-block: 12px;
+  }
+
+  .travel-nav-toggle {
+    display: inline-flex;
+  }
+
+  .travel-nav-menu {
+    display: none;
+    flex: 0 0 100%;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid #e3edf8;
+  }
+
+  .travel-nav-menu.is-open,
+  .travel-nav-links {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .travel-nav-account {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .site-shell,
+  .home-shell {
+    width: calc(100% - 32px);
+  }
+
+  .footer-content,
+  .footer-bottom {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .travel-navbar * {
+    transition: none;
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "default": {
+    "accommodation": {
+      "unit": "VND/room/night",
+      "capacity_per_room": 2,
+      "prices": {
+        "economy": 450000,
+        "standard": 850000,
+        "premium": 2200000
+      },
+      "source": "Existing project internal estimate",
+      "verified_on": null,
+      "verification_status": "unverified_estimate",
+      "note": "Khung dự toán nội bộ, chưa được xác minh theo giá thị trường."
+    },
+    "food": {
+      "unit_by_meal": {
+        "breakfast": "VND/person/meal",
+        "lunch": "VND/person/meal",
+        "dinner": "VND/person/meal",
+        "snack": "VND/person/day"
+      },
+      "prices": {
+        "breakfast": {
+          "economy": 40000,
+          "standard": 60000,
+          "premium": 120000
+        },
+        "lunch": {
+          "economy": 90000,
+          "standard": 150000,
+          "premium": 300000
+        },
+        "dinner": {
+          "economy": 120000,
+          "standard": 200000,
+          "premium": 450000
+        },
+        "snack": {
+          "economy": 40000,
+          "standard": 60000,
+          "premium": 120000
+        }
+      },
+      "source": "Existing project internal estimate",
+      "verified_on": null,
+      "verification_status": "unverified_estimate",
+      "note": "Khung dự toán nội bộ, chưa được xác minh theo giá thị trường."
+    },
+    "local_transport": null,
+    "attractions": [],
+    "sightseeing_estimates": {
+      "museum": {"unit":"người/lượt","prices":{"economy":30000,"standard":40000,"premium":50000},"source":"Khung tham khảo từ mức thu của Bảo tàng Hà Nội và Bảo tàng Lịch sử quốc gia","source_url":"https://vietnamtourism.gov.vn/post/60131","verified_on":"2026-12-18","verification_status":"unverified_estimate","note":"Chỉ áp dụng khi nguồn bản đồ ghi rõ bảo tàng có thu phí. Đây là khung đối chiếu, không phải mức thu tại điểm này."}
+    }
+  },
+  "destinations": [
+    {
+      "name": "Hà Nội",
+      "aliases": ["Ha Noi", "Hanoi", "Thủ đô Hà Nội", "Thu do Ha Noi"],
+      "accommodation": {
+        "unit": "VND/room/night",
+        "capacity_per_room": 2,
+        "prices": {"economy": 700000, "standard": 1300000, "premium": 3000000},
+        "source": "User-provided proposed estimate",
+        "verified_on": null,
+        "verification_status": "unverified_estimate",
+        "note": "Khung dự toán đề xuất, chưa được xác minh theo giá thị trường."
+      },
+      "food": null,
+      "local_transport": null,
+      "attractions": []
+    },
+    {
+      "name": "TP. Hồ Chí Minh",
+      "aliases": ["TP.HCM", "TPHCM", "Thành phố Hồ Chí Minh", "Ho Chi Minh City", "Hồ Chí Minh", "Ho Chi Minh", "Sài Gòn", "Sai Gon", "Saigon"],
+      "accommodation": {
+        "unit": "VND/room/night",
+        "capacity_per_room": 2,
+        "prices": {"economy": 800000, "standard": 1500000, "premium": 3500000},
+        "source": "User-provided proposed estimate",
+        "verified_on": null,
+        "verification_status": "unverified_estimate",
+        "note": "Khung dự toán đề xuất, chưa được xác minh theo giá thị trường."
+      },
+      "food": null,
+      "local_transport": null,
+      "attractions": []
+    },
+    {
+      "name": "Ninh Bình",
+      "aliases": ["Ninh Binh", "Ninhbinh"],
+      "accommodation": {
+        "unit": "VND/room/night",
+        "capacity_per_room": 2,
+        "prices": {"economy": 600000, "standard": 1000000, "premium": 2500000},
+        "source": "User-provided proposed estimate",
+        "verified_on": null,
+        "verification_status": "unverified_estimate",
+        "note": "Khung dự toán đề xuất, chưa được xác minh theo giá thị trường."
+      },
+      "food": null,
+      "local_transport": null,
+      "attractions": [
+        {
+          "name": "Tràng An",
+          "aliases": ["Trang An", "Quần thể danh thắng Tràng An"],
+          "ticket_type": "boat",
+          "activity_keywords": ["thuyền", "đò", "boat"],
+          "unit": "VND/person/boat-activity",
+          "prices": {"economy": 150000, "standard": 250000, "premium": 400000},
+          "source": "Existing project internal estimate",
+          "verified_on": null,
+          "verification_status": "unverified_estimate",
+          "note": "Khung tham khảo cho hoạt động đi thuyền tại Tràng An, cần xác nhận với đơn vị cung cấp.",
+          "current_tariff": {"aliases":["Khu du lịch sinh thái Tràng An","Khu sinh thái Tràng An","Khu sinh thái Tràng An Ninh Bình","Khu du lịch Tràng An","Bến thuyền Tràng An"],"match_place":true,"fee_kind":"required_service","unit":"người/lượt","prices":{"economy":300000,"standard":300000,"premium":300000},"source":"Hiệp hội Du lịch Ninh Bình","source_url":"https://visitninhbinh.org/listing/quan-the-danh-thang-trang-an/","verified_on":"2026-12-18","verification_status":"unverified_estimate","note":"Vé tham khảo năm 2026 cho người lớn, đã gồm thuyền và tham quan theo tuyến."}
+        },
+        {"name":"Hang Múa","aliases":["Hang Múa Ninh Bình","Khu du lịch Hang Múa","Hang Múa Ecolodge"],"ticket_type":"admission","match_place":true,"fee_kind":"admission","unit":"người/lượt","prices":{"economy":100000,"standard":100000,"premium":100000},"source":"Hiệp hội Du lịch Ninh Bình","source_url":"https://visitninhbinh.org/listing/hang-mua/","verified_on":"2026-12-18","verification_status":"unverified_estimate","note":"Mức tham khảo từ 100.000 đ. Thuê trang phục và gửi xe tính riêng."}
+      ]
+    },
+    {
+      "name": "Đà Lạt",
+      "aliases": ["Da Lat", "Dalat"],
+      "sightseeing_estimates": {
+        "garden": {"unit":"người/lượt","prices":{"economy":50000,"standard":75000,"premium":100000},"source":"Khung đối chiếu vé vườn hoa tại Đà Lạt","source_url":"https://visitlamdong.vn/vi/runghoadl","verified_on":"2026-12-18","verification_status":"unverified_estimate","note":"Khung tổng hợp từ một số vườn hoa địa phương. Chỉ áp dụng nếu bản đồ ghi rõ điểm này thu phí."}
+      },
+      "accommodation": {
+        "unit": "VND/room/night",
+        "capacity_per_room": 2,
+        "prices": {"economy": 650000, "standard": 1200000, "premium": 2800000},
+        "source": "User-provided proposed estimate",
+        "verified_on": null,
+        "verification_status": "unverified_estimate",
+        "note": "Khung dự toán đề xuất, chưa được xác minh theo giá thị trường."
+      },
+      "food": null,
+      "local_transport": null,
+      "attractions": [
+        {"name":"Thác Datanla","aliases":["Khu du lịch Datanla","Khu du lịch thác Datanla","Thác Đatanla","Datanla"],"ticket_type":"admission","match_place":true,"fee_kind":"admission","unit":"người/lượt","prices":{"economy":80000,"standard":80000,"premium":80000},"source":"Dalattourist","source_url":"https://dalattourist.com.vn/diem-den/khu-du-lich-datanla","verified_on":"2026-12-18","verification_status":"verified","note":"Vé tham quan người lớn. Xe trượt và dịch vụ mua riêng tính theo gói.","services":[{"name":"Xe trượt thác 3 Datanla","aliases":["Xe trượt Datanla","Xe trượt thác Datanla","Vé xe trượt Datanla"],"unit":"người/lượt","includes_base":true,"prices":{"economy":250000,"standard":250000,"premium":250000},"source":"Dalattourist","source_url":"https://dalattourist.com.vn/diem-den/khu-du-lich-datanla","verified_on":"2026-12-18","verification_status":"verified","note":"Gói thác 3 đã gồm vé tham quan thác 3. Vé xe trượt thác 1 có chính sách riêng."}]},
+        {"name":"Hồ Xuân Hương","aliases":["Hồ Xuân Hương Đà Lạt"],"ticket_type":"admission","match_place":true,"fee_kind":"free","unit":"người/lượt","prices":{"economy":0,"standard":0,"premium":0},"source":"Cổng du lịch Đà Lạt","source_url":"https://dalat.vn/vi/hoxuanhuong","verified_on":"2026-12-18","verification_status":"verified","note":"Miễn phí dạo quanh hồ. Xe đạp, đạp vịt và dịch vụ thuê tính riêng."},
+        {"name":"Chợ Đà Lạt","aliases":["Chợ đêm Đà Lạt","Chợ Âm Phủ","Chợ Trung tâm Đà Lạt"],"ticket_type":"admission","match_place":true,"fee_kind":"free","unit":"người/lượt","prices":{"economy":0,"standard":0,"premium":0},"source":"Vietnam Airlines","source_url":"https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/cho-dem-da-lat","verified_on":"2026-12-18","verification_status":"verified","note":"Miễn phí tham quan chợ. Mua sắm, ăn uống và gửi xe tính riêng."},
+        {"name":"Chùa Linh Phước","aliases":["Chùa Ve Chai","Chùa Linh Phước Đà Lạt"],"ticket_type":"admission","match_place":true,"fee_kind":"free","unit":"người/lượt","prices":{"economy":0,"standard":0,"premium":0},"source":"Cổng du lịch Đà Lạt","source_url":"https://dalat.vn/vi/chualinhphuoc","verified_on":"2026-12-18","verification_status":"verified","note":"Miễn phí vào chùa. Công đức tùy tâm."},
+        {"name":"Vườn hoa Thành phố Đà Lạt","aliases":["Vườn hoa thành phố","Vườn hoa Đà Lạt","Công viên hoa Đà Lạt"],"ticket_type":"admission","match_place":true,"fee_kind":"admission","unit":"người/lượt","prices":{"economy":100000,"standard":100000,"premium":100000},"source":"Tra Đà Lạt","source_url":"https://tradalat.com/dia-diem/","verified_on":"2026-12-18","verification_status":"unverified_estimate","note":"Giá tham khảo người lớn. Cổng du lịch còn niêm yết 30.000 đ; cần xác nhận giá theo ngày và dịp lễ."},
+        {"name":"Thung lũng Tình Yêu","aliases":["TTC World Thung lũng Tình Yêu","TTC World - Thung Lũng Tình Yêu","Thung lũng Tình Yêu Đà Lạt"],"ticket_type":"admission","match_place":true,"fee_kind":"admission","unit":"người/lượt","prices":{"economy":250000,"standard":250000,"premium":250000},"source":"Dalat Diary, giá tham khảo năm 2026","source_url":"https://dalatdiary.com/vn/thung-lung-tinh-yeu-da-lat/","verified_on":"2026-12-18","verification_status":"unverified_estimate","note":"Vé cơ bản người lớn. Cầu kính hoặc gói trò chơi có giá riêng."},
+        {"name":"Dinh III Bảo Đại","aliases":["Dinh III","Dinh 3","Dinh 3 Bảo Đại","Dinh Bảo Đại Đà Lạt"],"ticket_type":"admission","match_place":true,"fee_kind":"admission","unit":"người/lượt","prices":{"economy":25000,"standard":25000,"premium":25000},"source":"Cổng du lịch Đà Lạt","source_url":"https://dalat.vn/vi/dinhiii","verified_on":"2026-12-18","verification_status":"unverified_estimate","note":"Mức đăng trên cổng du lịch, chưa xác nhận biểu giá hiện hành tại quầy. Hóa trang và chụp ảnh dịch vụ tính riêng."},
+        {"name":"Quảng trường Lâm Viên","aliases":["Quảng trường Lâm Viên Đà Lạt"],"ticket_type":"admission","match_place":true,"fee_kind":"free","unit":"người/lượt","prices":{"economy":0,"standard":0,"premium":0},"source":"Cổng du lịch Đà Lạt","source_url":"https://dalat.vn/vi/detailnews/?id=news_223&t=dalat-city","verified_on":"2026-12-18","verification_status":"verified","note":"Miễn phí không gian quảng trường. Sự kiện, mua sắm và gửi xe có thể tính riêng."},
+        {"name":"Thiền viện Trúc Lâm","aliases":["Thiền viện Trúc Lâm Đà Lạt","Thiền viện Trúc Lâm Tuyền Lâm"],"ticket_type":"admission","match_place":true,"fee_kind":"free","unit":"người/lượt","prices":{"economy":0,"standard":0,"premium":0},"source":"Cổng du lịch Đà Lạt","source_url":"https://dalat.vn/en/thienvientruclam","verified_on":"2026-12-18","verification_status":"verified","note":"Miễn phí vào thiền viện. Vé cáp treo tính riêng.","services":[
+          {"name":"Cáp treo Trúc Lâm một chiều","aliases":["Cáp treo Đà Lạt một chiều"],"unit":"người/lượt","prices":{"economy":120000,"standard":120000,"premium":120000},"source":"Dalattourist","source_url":"https://dalattourist.com.vn/dat-ve/buoc1","verified_on":"2026-12-18","verification_status":"verified"},
+          {"name":"Cáp treo Trúc Lâm khứ hồi","aliases":["Cáp treo Đà Lạt khứ hồi"],"unit":"người/lượt","prices":{"economy":150000,"standard":150000,"premium":150000},"source":"Dalattourist","source_url":"https://dalattourist.com.vn/dat-ve/buoc1","verified_on":"2026-12-18","verification_status":"verified"}
+        ]},
+        {"name":"Langbiang","aliases":["Khu du lịch Langbiang","Núi Langbiang"],"activity_keywords":["tham quan","vào cổng"],"ticket_type":"admission","unit":"người/lượt","prices":{"economy":50000,"standard":50000,"premium":50000},"source":"Dalattourist","source_url":"https://dalattourist.com.vn/diem-den/khu-du-lich-langbiang","verified_on":"2026-12-17","verification_status":"verified","note":"Vé tham quan người lớn. Chưa gồm xe đưa đón và hoạt động mua riêng."},
+        {"name":"Ga Đà Lạt","aliases":["Nhà ga Đà Lạt","Ga xe lửa Đà Lạt","Nhà ga xe lửa Đà Lạt"],"ticket_type":"admission","match_place":true,"fee_kind":"admission","unit":"người/lượt","prices":{"economy":50000,"standard":50000,"premium":50000},"source":"Cổng du lịch Đà Lạt, theo thông báo của đơn vị đường sắt","source_url":"https://dalat.vn/vi/detailnews/?id=news_1193&t=dalat","verified_on":"2026-12-18","verification_status":"verified","note":"Vé tham quan nhà ga. Vé đi tàu du lịch tính riêng.","services":[{"name":"Đi tàu Ga Đà Lạt","aliases":["Đi tàu Đà Lạt – Trại Mát"],"unit":"người/lượt","source":"Đơn vị đường sắt","source_url":"https://dalat.vn/vi/detailnews/?id=news_1193&t=dalat","verification_status":"unknown","note":"Giá tàu phụ thuộc chuyến và hạng ghế; cần kiểm tra khi chọn."}]}
+      ]
+    },
+    {
+      "name": "Đà Nẵng",
+      "aliases": ["Da Nang", "Danang"],
+      "accommodation": {
+        "unit": "VND/room/night",
+        "capacity_per_room": 2,
+        "prices": {"economy": 650000, "standard": 1200000, "premium": 3000000},
+        "source": "User-provided proposed estimate",
+        "verified_on": null,
+        "verification_status": "unverified_estimate",
+        "note": "Khung dự toán đề xuất, chưa được xác minh theo giá thị trường."
+      },
+      "food": null,
+      "local_transport": null,
+      "attractions": [
+        {"name":"Ngũ Hành Sơn","aliases":["Danh thắng Ngũ Hành Sơn","Thủy Sơn","Núi Thủy Sơn","Ngũ Hành Sơn Đà Nẵng"],"ticket_type":"admission","match_place":true,"unit":"người/lượt","prices":{"economy":40000,"standard":40000,"premium":40000},"source":"Cổng thông tin du lịch Đà Nẵng","source_url":"https://danangfantasticity.com/en/danh-thang-ngu-hanh-son","verified_on":"2026-12-18","verification_status":"verified","note":"Vé Thủy Sơn cho người lớn. Động Âm Phủ và thang máy bán riêng."}
+      ]
+    },
+    {
+      "name": "Phú Quốc",
+      "aliases": ["Phu Quoc", "PhuQuoc"],
+      "accommodation": {
+        "unit": "VND/room/night",
+        "capacity_per_room": 2,
+        "prices": {"economy": 800000, "standard": 1500000, "premium": 3500000},
+        "source": "User-provided proposed estimate",
+        "verified_on": null,
+        "verification_status": "unverified_estimate",
+        "note": "Khung dự toán đề xuất, chưa được xác minh theo giá thị trường."
+      },
+      "food": null,
+      "local_transport": null,
+      "attractions":[{"name":"VinWonders Phú Quốc","ticket_type":"admission","match_place":true,"unit":"người/lượt","prices":{"economy":1050000,"standard":1050000,"premium":1050000},"source":"VinWonders Phú Quốc","source_url":"https://vinwonders.com/vi/vinwonders-phu-quoc-price-and-regulations/","verified_on":"2026-12-17","verification_status":"verified","note":"Vé tiêu chuẩn cho khách cao từ 140 cm. Chưa áp dụng nhóm miễn hoặc giảm giá."}]
+    },
+    {
+      "name": "Nha Trang",
+      "aliases": ["NhaTrang"],
+      "accommodation": {
+        "unit": "VND/room/night",
+        "capacity_per_room": 2,
+        "prices": {"economy": 650000, "standard": 1200000, "premium": 2800000},
+        "source": "User-provided proposed estimate",
+        "verified_on": null,
+        "verification_status": "unverified_estimate",
+        "note": "Khung dự toán đề xuất, chưa được xác minh theo giá thị trường."
+      },
+      "food": null,
+      "local_transport": null,
+      "attractions": []
+    },
+    {
+      "name": "Vũng Tàu",
+      "aliases": ["Vung Tau", "VungTau"],
+      "accommodation": {
+        "unit": "VND/room/night",
+        "capacity_per_room": 2,
+        "prices": {"economy": 650000, "standard": 1100000, "premium": 2500000},
+        "source": "User-provided proposed estimate",
+        "verified_on": null,
+        "verification_status": "unverified_estimate",
+        "note": "Khung dự toán đề xuất, chưa được xác minh theo giá thị trường."
+      },
+      "food": null,
+      "local_transport": null,
+      "attractions": [
+        {"name":"Tượng Chúa Kitô Vua","aliases":["Tượng Chúa Kitô","Tượng Chúa Giang Tay","Tượng Chúa Kitô Vũng Tàu"],"ticket_type":"admission","match_place":true,"fee_kind":"free","unit":"người/lượt","prices":{"economy":0,"standard":0,"premium":0},"source":"Cổng du lịch TP.HCM","source_url":"https://hello.hochiminhcity.gov.vn/vi/discover/tuong-chua-kito-vua","verified_on":"2026-12-18","verification_status":"verified","note":"Miễn phí tham quan thông thường."},
+        {"name":"Bạch Dinh","aliases":["Bạch Dinh Vũng Tàu","Villa Blanche"],"ticket_type":"admission","match_place":true,"fee_kind":"admission","unit":"người/lượt","prices":{"economy":15000,"standard":15000,"premium":15000},"source":"Cổng du lịch TP.HCM","source_url":"https://hello.hochiminhcity.gov.vn/vi/discover/bach-dinh","verified_on":"2026-12-18","verification_status":"unverified_estimate","note":"Mức tham khảo tháng 11/2026. Vé sự kiện hoặc dịch vụ riêng cần xác nhận."}
+      ]
+    },
+    {
+      "name": "Cần Thơ",
+      "aliases": ["Can Tho", "CanTho"],
+      "accommodation": {
+        "unit": "VND/room/night",
+        "capacity_per_room": 2,
+        "prices": {"economy": 500000, "standard": 900000, "premium": 2000000},
+        "source": "User-provided proposed estimate",
+        "verified_on": null,
+        "verification_status": "unverified_estimate",
+        "note": "Khung dự toán đề xuất, chưa được xác minh theo giá thị trường."
+      },
+      "food": null,
+      "local_transport": null,
+      "attractions": [
+        {"name":"Chùa Ông","aliases":["Chùa Ông Cần Thơ","Quảng Triệu Hội Quán"],"ticket_type":"admission","match_place":true,"fee_kind":"free","unit":"người/lượt","prices":{"economy":0,"standard":0,"premium":0},"source":"Cổng thông tin du lịch Cần Thơ","source_url":"https://canthotourism.vn/iv/chuaong","verified_on":"2026-12-17","verification_status":"verified","note":"Cổng du lịch địa phương ghi nhận miễn phí tham quan."},
+        {"name":"Bến Ninh Kiều","aliases":["Công viên Bến Ninh Kiều","Công viên Ninh Kiều","Bến Ninh Kiều Cần Thơ","Cầu đi bộ Ninh Kiều"],"ticket_type":"admission","match_place":true,"fee_kind":"free","unit":"người/lượt","prices":{"economy":0,"standard":0,"premium":0},"source":"Go Vietnam","source_url":"https://govietnam.travel/destination/ninh-kieu-wharf-cai-rang-floating-market/","verified_on":"2026-12-18","verification_status":"unverified_estimate","note":"Miễn phí vào không gian công cộng theo nguồn tham khảo. Du thuyền và mua sắm tính riêng."}
+      ]
+    },
+    {
+      "name": "Sa Pa",
+      "aliases": ["Sapa", "SaPa"],
+      "accommodation": {
+        "unit": "VND/room/night",
+        "capacity_per_room": 2,
+        "prices": {"economy": 650000, "standard": 1200000, "premium": 3000000},
+        "source": "User-provided proposed estimate",
+        "verified_on": null,
+        "verification_status": "unverified_estimate",
+        "note": "Khung dự toán đề xuất, chưa được xác minh theo giá thị trường."
+      },
+      "food": null,
+      "local_transport": null,
+      "attractions": []
+    },
+    {
+      "name": "Hạ Long",
+      "aliases": ["Ha Long", "Halong"],
+      "accommodation": {
+        "unit": "VND/room/night",
+        "capacity_per_room": 2,
+        "prices": {"economy": 700000, "standard": 1300000, "premium": 3000000},
+        "source": "User-provided proposed estimate",
+        "verified_on": null,
+        "verification_status": "unverified_estimate",
+        "note": "Khung dự toán đề xuất, chưa được xác minh theo giá thị trường."
+      },
+      "food": null,
+      "local_transport": null,
+      "attractions": []
+    },
+    {
+      "name": "Huế",
+      "aliases": ["Hue"],
+      "accommodation": {
+        "unit": "VND/room/night",
+        "capacity_per_room": 2,
+        "prices": {"economy": 500000, "standard": 900000, "premium": 2200000},
+        "source": "User-provided proposed estimate",
+        "verified_on": null,
+        "verification_status": "unverified_estimate",
+        "note": "Khung dự toán đề xuất, chưa được xác minh theo giá thị trường."
+      },
+      "food": null,
+      "local_transport": null,
+      "attractions": []
+    },
+    {
+      "name": "Hội An",
+      "aliases": ["Hoi An", "HoiAn"],
+      "accommodation": null,
+      "food": null,
+      "local_transport": null,
+      "attractions": [
+        {"name":"Làng gốm Thanh Hà","aliases":["Làng gốm cổ Thanh Hà","Làng gốm Thanh Hà Hội An"],"ticket_type":"admission","match_place":true,"unit":"người/lượt","prices":{"economy":35000,"standard":35000,"premium":35000},"source":"Cổng Di sản Văn hóa thế giới Hội An","source_url":"https://hoianworldheritage.org.vn/vi/news/Du-lich-Hoi-An/ve-lang-thanh-ha-ngam-nhung-nu-cuoi-don-hau-2685.hwh","verified_on":"2026-12-18","verification_status":"verified","note":"Vé người lớn tham quan làng nghề. Không thay cho vé phố cổ."},
+        {"name":"Làng rau Trà Quế","aliases":["Làng rau Trà Quế Hội An","Làng rau hữu cơ Trà Quế"],"ticket_type":"admission","match_place":true,"unit":"người/lượt","prices":{"economy":35000,"standard":35000,"premium":35000},"source":"Cổng Di sản Văn hóa thế giới Hội An","source_url":"https://www.hoianworldheritage.org.vn/vi/news/Dieu-can-biet/ve-tham-quan-hoi-an-1940.hwh","verified_on":"2026-12-18","verification_status":"unverified_estimate","note":"Vé tham khảo tại làng rau. Dịch vụ trải nghiệm có hướng dẫn hoặc bữa ăn tính riêng."},
+        {"name":"Biển An Bàng","aliases":["Bãi biển An Bàng","Biển An Bàng Hội An"],"ticket_type":"admission","match_place":true,"fee_kind":"free","unit":"người/lượt","prices":{"economy":0,"standard":0,"premium":0},"source":"Vietnam Airlines","source_url":"https://www.vietnamairlines.com/be/vi/plan-book/travel/travel-guide/dia-diem-check-in-da-nang","verified_on":"2026-12-18","verification_status":"verified","note":"Miễn phí tham quan bãi biển công cộng. Ghế, gửi xe và dịch vụ tính riêng."},
+        {"name":"Phố cổ Hội An","aliases":["Khu phố cổ Hội An","Đô thị cổ Hội An"],"ticket_type":"heritage_pass","unit":"người/vé","prices":{"economy":120000,"standard":120000,"premium":120000},"source":"Trung tâm Bảo tồn Di sản Văn hóa Thế giới Hội An","source_url":"https://hoianworldheritage.org.vn/vi/news/Du-lich-Hoi-An/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-hanh-trinh-cham-ve-nguyen-ban-giua-long-di-san-3033.hwh","verified_on":"2026-12-17","verification_status":"verified","package_days":3,"package_groups":{"bridge_or_temple":{"names":["Chùa Cầu","Miếu Quan Công"],"limit":1},"heritage_houses":{"names":["Hội quán Phúc Kiến","Hội quán Phước Kiến","Nhà cổ Tấn Kỳ","Nhà cổ Phùng Hưng"],"limit":3},"museum":{"names":["Bảo tàng Hội An","Bảo tàng Lịch sử Văn hóa Hội An"],"limit":1}},"note":"Dự toán theo gói 120.000 đồng có bảo tàng, tối đa ba ngày. Giới hạn điểm theo nhóm vé. Có gói phổ thông 80.000 đồng với quyền lợi khác."},
+        {"name":"Thánh địa Mỹ Sơn","aliases":["Khu đền tháp Mỹ Sơn"],"ticket_type":"admission","match_place":true,"unit":"người/lượt","prices":{"economy":150000,"standard":150000,"premium":150000},"source":"Ban Quản lý Di sản Văn hóa Thế giới Mỹ Sơn","source_url":"https://disanvanhoamyson.vn/tin-tuc/thong-tin-huong-dan-tham-quan-my-son.html","verified_on":null,"verification_status":"unverified_estimate","note":"Tham khảo mức khách quốc tế theo hướng dẫn công bố năm 2020. Vui lòng xác nhận biểu phí hiện hành theo đối tượng khách."}
+      ]
+    },
+    {
+      "name": "Quy Nhơn",
+      "aliases": ["Quy Nhon", "QuyNhon"],
+      "accommodation": null,
+      "food": null,
+      "local_transport": null,
+      "attractions": []
+    },
+    {
+      "name": "Trà Vinh",
+      "aliases": ["Tra Vinh", "TraVinh"],
+      "accommodation": null,
+      "food": null,
+      "local_transport": null,
+      "attractions": []
+    },
+    {
+      "name": "Vĩnh Long",
+      "aliases": ["Vinh Long", "VinhLong"],
+      "accommodation": null,
+      "food": null,
+      "local_transport": null,
+      "attractions": []
+    }
+  ]
+}

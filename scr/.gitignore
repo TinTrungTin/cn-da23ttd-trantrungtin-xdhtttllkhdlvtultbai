@@ -1,0 +1,67 @@
+
+# ReactJS
+node_modules/
+dist/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Bao mat
+.env
+.env.*
+!.env.example
+
+# VS Code
+.vscode/
+.DS_Store
+
+# Database
+*.sql
+*.sqlite3
+
+!backend/migrations/061_up.sql
+!backend/migrations/061_down.sql
+*.dump
+*.bak
+*backup.py
+
+# Local state, private validation artifacts and exports
+*.log
+*.pem
+*.key
+*.p12
+*.sql.*
+*.dmp
+*.sqlite
+*.db
+*.har
+*.env
+*.env.local
+*.credentials.json
+credentials*.json
+secrets.*
+.cache/
+.pytest_cache/
+.ruff_cache/
+.vite/
+coverage/
+build/
+.vercel/
+.netlify/
+/Microsoft/
+/acceptance-evidence/
+/ui-screens/
+/backups/
+/backend/test_results*.txt
+/*REPORT.md
+/*CHECKLIST.md
+/*MEASUREMENTS.*
+/*RESULTS.csv
+/*TEST_CASES.csv
+!HOSTING_PREPARATION_REPORT.md
+!HOSTING_DEPLOYMENT_CHECKLIST.md
+!backend/migrations/070_schema.sql
+!backend/migrations/071_reference.sql
